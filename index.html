@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10131d">
+  <meta name="description" content="MOHAMMED AI - مساحة واحدة للمحادثة والإبداع والبرمجة والبحث.">
+  <title>MOHAMMED AI</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="MOHAMMED AI الرئيسية">
+        <span class="brand-mark">M</span><span>MOHAMMED <b>AI</b></span>
+      </a>
+      <button class="new-chat" id="newChat">＋ محادثة جديدة</button>
+      <p class="side-label">مساحة العمل</p>
+      <nav class="nav-list" aria-label="الأقسام">
+        <button class="nav-item active" data-mode="chat">✦ <span>المحادثة الذكية</span></button>
+        <button class="nav-item" data-mode="images">▧ <span>إنشاء الصور</span><em>قريبًا</em></button>
+        <button class="nav-item" data-mode="video">▶ <span>إنشاء الفيديو</span><em>قريبًا</em></button>
+        <button class="nav-item" data-mode="code">⌘ <span>البرمجة</span></button>
+        <button class="nav-item" data-mode="research">⌕ <span>البحث والتحليل</span></button>
+        <button class="nav-item" data-mode="agents">◈ <span>الوكلاء الذكيون</span><em>قريبًا</em></button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="status-dot"></div><span>نسخة تجريبية محلية</span>
+        <small>الإصدار 0.1.0</small>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-button" id="menuButton" aria-label="فتح القائمة">☰</button>
+        <span class="top-title">مساحة الذكاء الاصطناعي</span>
+        <span class="beta">BETA</span>
+      </header>
+
+      <section class="workspace">
+        <div class="welcome" id="welcome">
+          <div class="eyebrow"><span></span> عالمك الذكي يبدأ من هنا</div>
+          <h1>أهلًا بك في <span>MOHAMMED AI</span></h1>
+          <p>مساحة واحدة تجمع أدوات الذكاء الاصطناعي التي تحتاجها للعمل والإبداع والتعلّم.</p>
+        </div>
+
+        <div class="feature-grid" id="featureGrid">
+          <button class="feature-card" data-mode="chat"><span class="feature-icon violet">✦</span><strong>المحادثة الذكية</strong><small>اسأل، ناقش، وتعلّم</small><span class="card-arrow">↙</span></button>
+          <button class="feature-card" data-mode="images"><span class="feature-icon pink">▧</span><strong>إنشاء الصور</strong><small>حوّل أفكارك إلى صور</small><span class="card-arrow">↙</span></button>
+          <button class="feature-card" data-mode="video"><span class="feature-icon orange">▶</span><strong>إنشاء الفيديو</strong><small>أفكارك في صورة فيديو</small><span class="card-arrow">↙</span></button>
+          <button class="feature-card" data-mode="code"><span class="feature-icon blue">⌘</span><strong>مساعد البرمجة</strong><small>ابنِ مواقع ومشروعات</small><span class="card-arrow">↙</span></button>
+          <button class="feature-card" data-mode="research"><span class="feature-icon green">⌕</span><strong>البحث والتحليل</strong><small>نظّم المعلومات والأفكار</small><span class="card-arrow">↙</span></button>
+          <button class="feature-card" data-mode="agents"><span class="feature-icon gold">◈</span><strong>الوكلاء الذكيون</strong><small>مهام متعددة في المستقبل</small><span class="card-arrow">↙</span></button>
+        </div>
+
+        <section class="chat-panel">
+          <div class="chat-heading"><div><span class="live-dot"></span><strong id="modeTitle">ابدأ محادثة جديدة</strong></div><small id="modeHint">اكتب ما تريد وسنطوّر التجربة معًا</small></div>
+          <div class="messages" id="messages">
+            <div class="assistant-message"><span class="mini-mark">M</span><p>مرحبًا! أنا واجهة MOHAMMED AI التجريبية. الواجهة جاهزة، وسنربط خدمات الذكاء الاصطناعي الحقيقية في مراحل التطوير التالية.</p></div>
+          </div>
+          <form class="composer" id="composer">
+            <textarea id="prompt" rows="1" placeholder="اكتب رسالتك هنا..." aria-label="رسالتك"></textarea>
+            <button type="submit" aria-label="إرسال الرسالة">↑</button>
+          </form>
+          <p class="disclaimer">هذه نسخة أولية؛ الرسائل هنا تجريبية ولا يتم إرسالها إلى نموذج ذكاء اصطناعي بعد.</p>
+        </section>
+        <footer>MOHAMMED AI <span>•</span> صُنع ليكبر مع أفكارك</footer>
+      </section>
+    </main>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
